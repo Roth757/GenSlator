@@ -1,0 +1,14 @@
+google-genai
+edge-tts
+pydub
+imageio-ffmpeg
+faster-whisper
+numpy
+yt-dlp
+
+# Python 3.13+ removed the stdlib `audioop` module required by pydub
+audioop-lts; python_version >= "3.13"
+
+# Apple Silicon (macOS arm64): GPU-accelerated Whisper via Apple MLX (Metal)
+# Falls back automatically to faster-whisper on CPU if unavailable.
+mlx-whisper; sys_platform == "darwin" and platform_machine == "arm64"

@@ -1,0 +1,1 @@
+"""GenSlator configuration package."""

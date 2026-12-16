@@ -1,0 +1,26 @@
+# Secrets & environment
+.env
+.venv/
+venv/
+ENV/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Working media & temporary pipeline files
+temp/
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
+*.mp3
+*.mp4
+*.wav
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
